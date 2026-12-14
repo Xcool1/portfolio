@@ -2,7 +2,7 @@
 
 
 ## About
-I am a Master's graduate in Security Informatics from Johns Hopkins University with hands-on experience in CloudOps and a focus on DevSecOps. Combining an entrepreneurial mindset with a strong foundation in cybersecurity, product management, data science, and UX, I build resilient, user-centric software. Below is a selection of my engineering, research, and development projects.
+I am a Master's graduate in Security Informatics from Johns Hopkins University with hands-on experience in CloudOps and a focus on DevSecOps. Combining an entrepreneurial mindset with a strong foundation in cybersecurity, product management, data science, and UX, I build resilient, user-centric products. Below is a selection of my engineering, research, and development projects.
 
 ## Resume
 

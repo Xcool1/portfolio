@@ -2,7 +2,7 @@
 
 
 ## About
-I am Masters Graduate from Johns Hopkins University in Security Informatics. DevSecOps ready professional with an entrepreneurial mindset and part time professional experience. I am passionate about the fields of cybersecurity, product management, data science, and user experience. This website showcases some of the projects I've worked on across my years of education, with links for further viewing.
+I am Masters Graduate from Johns Hopkins University in Security Informatics. DevSecOps ready professional with an entrepreneurial mindset and part time professional experience in CloudOps. I am passionate about the fields of cybersecurity, product management, data science, and user experience. This website showcases some of the projects I've worked on across my years of education, with links for further viewing.
 
 ## Resume
 

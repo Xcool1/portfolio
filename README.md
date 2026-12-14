@@ -2,7 +2,7 @@
 
 
 ## About
-I am a Computer Science and Economics BSLAS graduate from the University of Illinois at Urbana-Champaign, and I'm currently pursuing a Master’s in Security Informatics at Johns Hopkins University. With an entrepreneurial mindset, I am passionate about the fields of cybersecurity, data science, and user experience. This website showcases some of the projects I've worked on across my years of education, with links for further viewing.
+I am Masters Graduate from Johns Hopkins University in Security Informatics. DevSecOps ready professional with an entrepreneurial mindset and part time professional experience. I am passionate about the fields of cybersecurity, product management, data science, and user experience. This website showcases some of the projects I've worked on across my years of education, with links for further viewing.
 
 ## Resume
 
